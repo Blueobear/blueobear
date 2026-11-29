@@ -1,1 +1,2 @@
-im working on this readme whenever i feel like it
+<h1>hi! im blueobear</h1>
+welcome to my github profile!
